@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="6cm"
+     height="4cm"
+     viewBox="0 0 300 400">
+
+  <rect width="100%" height="100%" fill="none"/>
+
+  <!-- HT -->
+  <g transform="translate(-20,0) skewX(-15)">
+    <text x="70" y="190"
+          font-family="Impact, Arial Black, sans-serif"
+          font-size="170"
+          font-weight="900"
+          fill="white">
+      HT
+    </text>
+  </g>
+
+  <!-- 18 أقرب للحروف -->
+  <g transform="translate(-10,-25) skewX(-15)">
+    <text x="115" y="290"
+          font-family="Impact, Arial Black, sans-serif"
+          font-size="90"
+          font-weight="900"
+          fill="white">
+      18
+    </text>
+  </g>
+
+</svg>
